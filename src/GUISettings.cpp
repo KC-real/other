@@ -1,4 +1,4 @@
-#include "GUISettings.hpp"
+#include <GUI/GUISettings.hpp>
 
 int GUISettings::categoryIndex = 0;
 int GUISettings::pageIndex = 0;

@@ -1,11 +1,4 @@
 #pragma once
-#include <BNM/UnityStructures.hpp>
-#include <BNM/Il2CppHeaders.hpp>
-
-using namespace BNM;
-using namespace BNM::Structures;
-using namespace BNM::Structures::Unity;
-using namespace BNM::IL2CPP;
 
 class GUISettings {
 public:
@@ -25,3 +18,4 @@ public:
         cursorIndex = 0;
     }
 };
+
